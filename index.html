@@ -515,28 +515,18 @@
       section { padding: 44px 0; }
     }
   </style>
-</head>
+<link rel="stylesheet" href="assets/site.css"><link rel="stylesheet" href="umbrella.css"></head>
 <body>
   <header>
-    <div class="container nav">
-      <a href="#" class="brand">
-        <svg width="22" height="22" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-          <rect width="32" height="32" rx="7" fill="#0C0B09"/>
-          <rect x="1" y="1" width="30" height="30" rx="6" stroke="#C8A96E" stroke-opacity="0.48"/>
-          <path d="M9.5 10.5L16 22.5L22.5 10.5" stroke="#C8A96E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-          <circle cx="16" cy="9" r="1.5" fill="#F3EFE6"/>
-        </svg>
-        <span>Verified Data</span>
-      </a>
-      <nav class="nav-links" aria-label="Primary">
-        <a href="#demo">Demo</a>
-        <a href="#proof">Proof</a>
-        <a href="#faq">FAQ</a>
-        <a href="#feedback">Feedback</a>
-      </nav>
-      <a href="#connect" class="btn btn-primary" id="nav-cta">Connect to Verified Data</a>
-    </div>
-  </header>
+  <div class="wrap nav">
+    <nav class="nav-links" aria-label="Primary">
+      <a href="https://investor-website-1040417613689.us-central1.run.app/#tools">All tools</a>
+      <a href="https://investor-website-1040417613689.us-central1.run.app/#workflow">How it works</a>
+      <a href="#demo">Demo</a>
+      <a class="btn btn-primary nav-cta" href="https://investor-website-1040417613689.us-central1.run.app/#tools">Explore free tools</a>
+    </nav>
+  </div>
+</header>
 
   <main>
     <section class="hero">
@@ -738,16 +728,54 @@
     </section>
   </main>
 
-  <footer>
-    <div class="container footer-row">
-      <div>Verified Data &middot; <small>Operated by Drift Matter Labs</small> &middot; Informational only, not investment advice.</div>
-      <div class="footer-links">
-        <a href="https://verified-data-mcp-1040417613689.us-central1.run.app/privacy">Privacy Policy</a>
-        <a href="https://verified-data-mcp-1040417613689.us-central1.run.app/terms">Terms of Service</a>
-        <a href="https://verified-data-mcp-1040417613689.us-central1.run.app/support">Support &amp; Feedback</a>
+  <footer id="about">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <p>AI-powered tools for individual investors.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Products</h4>
+        <ul>
+          <li><a href="https://investor-website-1040417613689.us-central1.run.app/tools.html">Verified Data</a></li>
+          <li><a href="https://verified-fin-site-1040417613689.us-central1.run.app/">Verified Fin</a></li>
+          <li><a href="https://investor-website-1040417613689.us-central1.run.app/whale-tracker.html">Whale Tracker</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="https://investor-website-1040417613689.us-central1.run.app/tools.html">Tool catalogue</a></li>
+          <li><a href="https://investor-website-1040417613689.us-central1.run.app/#workflow">How it works</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="https://investor-website-1040417613689.us-central1.run.app/#about">About</a></li>
+          <li><a href="https://investor-website-1040417613689.us-central1.run.app/whale-tracker.html">Whale Tracker</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="https://investor-website-1040417613689.us-central1.run.app/support.html">Help and contact</a></li>
+          <li><a href="https://investor-website-1040417613689.us-central1.run.app/support.html#tool-pages">Tool pages</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="https://investor-website-1040417613689.us-central1.run.app/privacy.html">Privacy</a></li>
+          <li><a href="https://investor-website-1040417613689.us-central1.run.app/terms.html">Terms</a></li>
+        </ul>
       </div>
     </div>
-  </footer>
+    <div class="foot-bottom">
+      <p>Operated by Drift Matter Labs &middot; Informational only, not investment advice.</p>
+    </div>
+  </div>
+</footer>
 
   <script>
     document.getElementById('feedback-form').addEventListener('submit', async function (e) {
