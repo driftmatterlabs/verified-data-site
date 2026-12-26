@@ -684,13 +684,18 @@
       </div>
     </section>
 
-    <section id="connect"><div class="container">
-      <div class="section-kicker">Connect to Gemini</div>
-      <h2>Verified Data for Gemini</h2>
-      <p class="section-lead">We are preparing Verified Data for Google Connected Apps. Once approved and available, connection instructions will appear here.</p>
-      <p class="field-note">Availability is subject to Google's review and supported locations.</p>
-    </div></section>
-
+<section id='connect'><div class='container'>
+  <div class='section-kicker'>Connect</div>
+  <h2>How to connect Verified Data</h2>
+  <p class='section-lead'>Verified Data runs as an MCP server. Add it to ChatGPT as a connector, then ask for any US company's 10-K or 10-Q numbers in plain English.</p>
+  <ol class='connect-steps'>
+    <li>Copy the connector URL:<br><code>https://verified-data-mcp-1040417613689.us-central1.run.app/mcp</code></li>
+    <li>In ChatGPT, open your connector settings and add a new connector using that URL.</li>
+    <li>Approve the connection so ChatGPT can call Verified Data's tools.</li>
+    <li>Ask a question, for example "Apple revenue and operating margin from the latest 10-K". Every figure comes back with a link to the sec.gov filing.</li>
+  </ol>
+  <p class='field-note'>Gemini: Verified Data for Google Connected Apps is still in preparation, so there are no Gemini connection steps to publish yet.</p>
+</div></section>
     <section id="feedback">
       <div class="container">
         <div class="section-kicker">Feedback</div>
