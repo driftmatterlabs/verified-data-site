@@ -774,9 +774,9 @@
       var btn = form.querySelector('button[type="submit"]');
       var status = document.getElementById('fb-status');
       var fd = new FormData();
-      fd.append('entry.507157548', document.getElementById('fb-topic').value);
-      fd.append('entry.1610334340', document.getElementById('fb-email').value.trim());
-      fd.append('entry.841960670', document.getElementById('fb-message').value.trim());
+      fd.append('entry.990512656', 'Verified Data');
+      fd.append('entry.30123461', document.getElementById('fb-email').value.trim());
+      fd.append('entry.2119132647', document.getElementById('fb-topic').value + ' - ' + document.getElementById('fb-message').value.trim());
 
       btn.disabled = true;
       btn.textContent = 'Sending...';
