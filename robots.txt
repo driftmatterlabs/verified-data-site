@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://verified-data-site-1040417613689.us-central1.run.app/sitemap.xml
