@@ -519,7 +519,10 @@
 <body>
   <header>
   <div class="wrap nav">
-    <nav class="nav-links" aria-label="Primary">
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu">
+      <span class="nav-toggle-bars" aria-hidden="true"></span><span>Menu</span>
+    </button>
+    <nav class="nav-links" id="nav-menu" aria-label="Primary">
       <a href="https://investor-website-1040417613689.us-central1.run.app/#tools">All tools</a>
       <a href="https://investor-website-1040417613689.us-central1.run.app/#workflow">How it works</a>
       <a href="#demo">Demo</a>
@@ -810,5 +813,15 @@
       }
     });
   </script>
+<script>
+(() => {
+  const navToggle = document.querySelector('.nav-toggle');
+  const navMenu = document.getElementById('nav-menu');
+  if (!navToggle || !navMenu) return;
+  const setNav = (open) => { navMenu.classList.toggle('open', open); navToggle.setAttribute('aria-expanded', String(open)); };
+  navToggle.addEventListener('click', () => setNav(!navMenu.classList.contains('open')));
+  navMenu.addEventListener('click', (e) => { if (e.target.closest('a')) setNav(false); });
+})();
+</script>
 </body>
 </html>
